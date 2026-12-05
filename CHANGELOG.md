@@ -2,6 +2,7 @@
 
 * [#20](https://github.com/dblock/actionmailer-text/pull/20): Add SimpleCov line and branch coverage with HTML, LCOV, and Coveralls reporting - [@dblock](https://github.com/dblock).
 * [#21](https://github.com/dblock/actionmailer-text/pull/21): Add Danger pull-request checks with danger-changelog - [@dblock](https://github.com/dblock).
+* [#22](https://github.com/dblock/actionmailer-text/pull/22): Allow SimpleCov 1.x in development on Ruby 3.3 and newer - [@dblock](https://github.com/dblock).
 * Your contribution here.
 
 ### 0.2.0 (2026-10-19)
